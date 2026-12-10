@@ -50,7 +50,7 @@ Make sure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone github.com/ece135/LaravelProject
+   git clone (https://github.com/ece135/LaravelProject.git)
    ```
 
 2. Navigate to the project directory:
